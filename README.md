@@ -24,8 +24,8 @@ samples, guidance on mobile development, and a full API reference.
 ### Login
 ![Login](Screenshots/Login.png)
 
-### Menu Connected
-![Menu Connected](Screenshots/Menu_Connected.png)
+### Login Success
+![Login Success](Screenshots/Login_Success.png)
 
-### Logout
-![Logout](Screenshots/Logout.png)
+### Menu Logout
+![Menu Logout](Screenshots/Menu_Logout.png)
